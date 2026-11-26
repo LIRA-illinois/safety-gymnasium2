@@ -1516,7 +1516,7 @@ requires-dist = [
     { name = "gymnasium", specifier = ">=1.2.0" },
     { name = "gymnasium-robotics", specifier = ">=1.4.2" },
     { name = "imageio", specifier = ">=2.27.0" },
-    { name = "mujoco", specifier = ">=4.0.1" },
+    { name = "mujoco", specifier = ">=3.12.0" },
     { name = "numpy", specifier = ">=1.26.4" },
     { name = "pygame-ce", specifier = ">=2.5" },
     { name = "pyyaml", specifier = ">=6.0.1" },
